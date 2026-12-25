@@ -1,0 +1,19 @@
+{
+  "nef": {"w": 423, "h": 190, "images": 60, "colonnes": 6},
+  "coffres": {"w": 423, "h": 165, "images": 72, "colonnes": 8},
+  "sauvegarde": {"w": 423, "h": 150, "images": 72, "colonnes": 8},
+  "silence": {"w": 423, "h": 120, "images": 48, "colonnes": 6},
+  "miroir": {"w": 423, "h": 120, "images": 48, "colonnes": 6},
+  "couloirs": {"w": 423, "h": 120, "images": 48, "colonnes": 6},
+  "pieces": {"w": 423, "h": 120, "images": 48, "colonnes": 6},
+  "poros": {"w": 423, "h": 120, "images": 60, "colonnes": 6},
+  "forge": {"w": 423, "h": 120, "images": 48, "colonnes": 6},
+  "bingo": {"w": 423, "h": 120, "images": 72, "colonnes": 6},
+  "cartes": {"w": 423, "h": 130, "images": 60, "colonnes": 6, "art": "art/ascensio.png"},
+  "arene": {"w": 423, "h": 130, "images": 60, "colonnes": 6, "art": "art/ferme.png"},
+  "etagere-a": {"glsl": "etagere", "defs": {"N": "4.", "D": "0."}, "w": 423, "h": 100, "images": 48, "colonnes": 6},
+  "etagere-b": {"glsl": "etagere", "defs": {"N": "3.", "D": "4."}, "w": 423, "h": 110, "images": 48, "colonnes": 6},
+  "feu": {"w": 423, "h": 130, "images": 48, "colonnes": 6},
+  "outils": {"w": 423, "h": 100, "images": 48, "colonnes": 6, "art": "art/outils.png"},
+  "bandeau": {"w": 423, "h": 36, "images": 48, "colonnes": 6}
+}
